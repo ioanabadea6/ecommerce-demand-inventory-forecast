@@ -1,0 +1,10 @@
+Model,Acoperire P80 (%),Acoperire P90 (%),Acoperire P95 (%)
+1. Naive (Baseline),79.0,91.7,97.5
+2. Seasonal Naive (Baseline),80.5,90.9,96.9
+"3. ARIMA per SKU, selecție AIC (Baseline)",78.3,90.0,97.1
+4. TSB / Croston intermitent (Baseline),79.5,91.3,97.0
+5. Prophet Structural (Etapa 1),75.3,88.6,95.7
+6. Regime-LightGBM Poisson/Tweedie (Etapa 2),76.9,88.1,96.0
+7. HistGBM Poisson (Etapa 2),78.0,88.9,96.2
+8. Two-Stage Hybrid (ponderi globale),76.8,88.0,96.0
+9. IA-Hybrid: Two-Stage pe clase de cerere (Propus),77.3,88.8,96.1

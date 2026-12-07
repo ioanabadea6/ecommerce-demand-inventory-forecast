@@ -1,0 +1,7 @@
+Configurație,MAE,Fill Rate (%),Stock-out Days (%),Stock-out Units (Total),Overstock Proxy (Avg Units/SKU),Stoc Mediu (buc./SKU/zi),Cost Stocare ($),Cost Ruptură ($),Cost Total ($)
+A0. ARIMA + cuantile zilnice P90 (clasic),1.2543,95.005,2.4575,146.5,9.9025,13.0625,65.0025,167.41,232.41
+A1. Two-Stage Hybrid (ponderi globale) + cuantile zilnice P90,1.2051,96.0675,1.86,114.75,9.235,12.3875,61.5775,125.18,186.76
+A2. + ponderi pe clasă de cerere și TSB (IA-Hybrid) + cuantile zilnice P90,1.2127,95.7875,1.92,123.0,9.37,12.5175,61.765,128.245,190.01
+"A3. + conformal pe lead-time, pe clasă (P90)",1.2127,97.3925,1.265,77.0,11.5475,14.78,74.34,82.8325,157.1775
+A4. + nivel de serviciu optim din cost (PROPUS complet),1.2127,98.0275,0.9225,58.5,14.21,17.5025,94.4175,59.0725,153.495
+B. ARIMA + stratul de decizie propus (A3+A4),1.2543,97.3925,1.1175,77.25,15.27,18.57,98.2725,79.05,177.3225

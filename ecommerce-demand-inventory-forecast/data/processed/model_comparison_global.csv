@@ -1,0 +1,10 @@
+Model,MAE,RMSE,sMAPE (%),MASE,RMSSE,Fill Rate (%),Stock-out Days (%),Stock-out Units (Total),Overstock Proxy (Avg Units/SKU),Stoc Mediu (buc./SKU/zi),Cost Stocare ($),Cost Ruptură ($),Cost Total ($)
+1. Naive (Baseline),1.7589,3.6025,97.14,1.3124,1.0391,96.9,2.92,95.0,16.62,20.02,88.64,133.69,222.34
+2. Seasonal Naive (Baseline),1.4744,2.9133,91.4,1.1853,0.9998,98.08,0.71,59.0,11.48,14.92,74.18,91.65,165.83
+"3. ARIMA per SKU, selecție AIC (Baseline)",1.2874,2.4803,130.18,1.0486,0.7893,98.43,1.25,48.0,10.71,14.18,71.78,74.53,146.31
+4. TSB / Croston intermitent (Baseline),1.2657,2.4196,127.0,1.0532,0.7849,97.55,1.01,75.0,11.03,14.49,72.26,98.54,170.8
+5. Prophet Structural (Etapa 1),1.4251,2.9047,129.3,1.1039,0.8392,95.5,2.8,138.0,11.98,15.26,66.18,163.08,229.26
+6. Regime-LightGBM Poisson/Tweedie (Etapa 2),1.3089,2.5573,134.29,1.0676,0.8057,96.08,2.02,120.0,9.43,12.74,62.95,153.76,216.71
+7. HistGBM Poisson (Etapa 2),1.2896,2.5202,131.01,1.0598,0.7932,97.49,1.37,77.0,9.87,13.23,65.76,110.02,175.77
+8. Two-Stage Hybrid (ponderi globale),1.308,2.5262,133.7,1.0634,0.8021,96.77,1.55,99.0,9.91,13.27,64.24,129.29,193.53
+9. IA-Hybrid: Two-Stage pe clase de cerere (Propus),1.312,2.5534,131.99,1.0486,0.7949,97.23,1.37,85.0,10.49,13.88,64.58,113.71,178.29
